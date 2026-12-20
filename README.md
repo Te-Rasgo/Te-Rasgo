@@ -5,7 +5,7 @@ Graduate in **Internet Computing (Técnico em Informática para Internet)** at *
 Aiming for higher education in the ABC region (such as Computer Science at UFABC/FSA or Multiplatform Software Development at FATEC Mauá), while expanding into **C/C++**. Self-taught English (reading and speaking), with formal certification/courses as a future goal.
 
 ## 🎓 Capstone (TCC)
-- **[RGEats](https://github.com/jose9821/TCC/tree/main)** — Web platform to reduce food waste in Rio Grande da Serra by connecting local businesses with NGOs. Built with **PHP, MySQL, HTML, CSS, and JavaScript**; I contributed to [back-end logic, CSS styling and database modeling].
+- **[RGEats](https://github.com/jose9821/TCC/tree/main)** — Web platform to reduce food waste in Rio Grande da Serra by connecting local businesses with NGOs. Built with **PHP, MySQL, HTML, CSS, and JavaScript**; I contributed to back-end logic, CSS styling and database modeling.
 
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-russo-9466a3349/)
